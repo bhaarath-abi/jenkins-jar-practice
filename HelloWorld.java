@@ -12,7 +12,7 @@ public class HelloWorld {
         server.createContext("/", exchange -> {
 
             String response =
-                    "Hello from version7";
+                    "Hello from version8";
 
             exchange.sendResponseHeaders(200, response.length());
 
